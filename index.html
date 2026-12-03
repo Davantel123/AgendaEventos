@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda de eventos</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Agenda de eventos</h1>
+      <p>Centro cultural</p>
+    </header>
+    <!-- Campos de cadastro -->
+    <div class="cadastro">
+      <label for="inputNome">Nome do evento</label><br>
+      <input type="text" id="inputNome"><br><br>
+      <label for="inputData">Data</label><br>
+      <input type="text" id="inputData" inputmode="numeric" placeholder="DD/MM/AAAA" aria-describedby="mensagem"><br><br>
+      <button id="btnCadastrar" type="button">Cadastrar</button>
+    </div>
+
+    <p id="mensagem" class="mensagem" role="status"></p>
+    <section id="lista" aria-label="Eventos cadastrados"></section>
+  </main>
+</body>
+
+</html>
+
